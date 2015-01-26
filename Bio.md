@@ -2,9 +2,9 @@
 
 ## Contact
 
-e-mail
+  1.e-mail
 
-phone
+  2.phone
 
 ## Bio
 
